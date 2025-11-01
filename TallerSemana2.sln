@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34322.80
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TallerSemana2", "TallerSemana2\TallerSemana2.csproj", "{00857C4B-7D32-48E1-9C01-3DEA973DBCFC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00857C4B-7D32-48E1-9C01-3DEA973DBCFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00857C4B-7D32-48E1-9C01-3DEA973DBCFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00857C4B-7D32-48E1-9C01-3DEA973DBCFC}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{00857C4B-7D32-48E1-9C01-3DEA973DBCFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00857C4B-7D32-48E1-9C01-3DEA973DBCFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00857C4B-7D32-48E1-9C01-3DEA973DBCFC}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F30DC7B8-AAD5-413A-83DC-1A203E6BFB34}
+	EndGlobalSection
+EndGlobal

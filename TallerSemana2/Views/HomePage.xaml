@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TallerSemana2.Views.HomePage"
+             Title="Asistencias (Hoy)">
+
+    <VerticalStackLayout Padding="16" Spacing="10">
+        <Label x:Name="UserLabel" FontAttributes="Bold" />
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+            <Button Text="Marcar ENTRADA" Clicked="OnEntradaClicked"/>
+            <Button Grid.Column="1" Text="Marcar SALIDA" Clicked="OnSalidaClicked"/>
+        </Grid>
+
+        <CheckBox x:Name="GpsCheck" />
+        <Label Text="Intentar guardar ubicación (opcional)" />
+
+        <Label Text="Registros de hoy:" FontAttributes="Bold" />
+        <CollectionView x:Name="ListViewRecords" HeightRequest="260">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="8" Margin="0,4" HasShadow="False" BorderColor="{DynamicResource Gray950}">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Tipo}" FontAttributes="Bold"/>
+                            <Label Text="{Binding Timestamp, StringFormat='{}{0:HH:mm:ss}'}"/>
+                            <Label Text="{Binding LatLong}"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>
